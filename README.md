@@ -6,10 +6,12 @@ The day the last tram ran, for 82 cities, 1929 to 1988. Openings are well record
 
 | file | what |
 |---|---|
-| `last-trams.csv` | `last_day` (ISO date), `city`, `note`, `checked_against` |
+| `last-trams.csv` | `last_day` (ISO date), `city`, `country`, `note`, `checked_against` |
 | `derniers-jours.ics` | the same days as yearly all-day calendar entries |
 
 A row means the end of that city's *old* system, unless the note says otherwise. Several cities have built a new one since.
+
+There is a [daily puzzle](https://belledubois.com/first/) made from it: eight cities, put them in order.
 
 ## How sure are the dates
 
@@ -19,6 +21,7 @@ Left out because their sources disagree about the day: Cardiff, Brighton, Portsm
 
 ## Corrections
 
+- 2026-12-24: added a `country` column, third. England, Scotland, Wales and Northern Ireland are listed separately.
 - 2026-12-23: Gloucester moved from 12 to 11 January 1933. The 12th looks like the first day of the replacement buses. [Why](https://belledubois.com/log/ligne-morte-15-gloucester/).
 
 Wrong day? Missing city? Open an issue with a source, a newspaper if you have it.
